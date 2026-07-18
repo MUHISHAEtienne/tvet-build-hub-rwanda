@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Construction Pedagogy Documents</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <div class="logo">
+    <img src="images/logo/logo.png" alt="Building Construction Pedagogy Documents Logo">
+    <span>Building Construction Pedagogy Documents</span>
+</div>
+
+<ul>
+
+    <li><a href="#">Home</a></li>
+
+    <li><a href="pages/modules.html">Modules</a></li>
+
+    <li><a href="pages/about.html">About</a></li>
+
+    <li><a href="pages/contact.html">Contact</a></li>
+
+</ul>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Building Construction Pedagogy Documents
+            </h1>
+
+            <p>
+                A digital platform providing organized Notes,
+                Scheme of Work and Session Plans for Building
+                Construction trainers and learners.
+            </p>
+
+            <a href="pages/modules.html">
+    <button>
+        Explore Modules
+    </button>
+</a>
+
+        </div>
+
+    </section>
+
+
+<!-- Important Notice -->
+
+<section class="notice-section">
+
+<div class="notice-box">
+
+<h3>⚠️ N.B: Important Notice</h3>
+
+<p>
+All trainers and learners are advised to carefully verify that all
+documents, notes, session plans, schemes of work and other learning
+resources provided on this platform are aligned with the official
+curriculum issued by Rwanda TVET Board (RTB).
+</p>
+
+</div>
+
+</section>
+
+    <!-- About Section -->
+    <section class="about">
+
+        <h2>About Our Platform</h2>
+
+        <p>
+            This platform is designed to support Building Construction
+            education by providing easy access to professional
+            pedagogical documents for Level 3, Level 4 and Level 5.
+        </p>
+
+    </section>
+
+    <!-- Module Search Section -->
+
+    <section class="search-section">
+
+        <h2>🔍 Search Building Construction Modules</h2>
+
+        <div class="search-container">
+
+            <input 
+            type="text" 
+            id="homeSearch"
+            placeholder="Search module e.g. RCD, ArchiCAD, Roof">
+
+            <button onclick="goToModules()">
+                Search
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Levels Section -->
+    <section class="levels">
+
+        <h2>Building Construction Levels</h2>
+
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Level 3 BDC</h3>
+                <p>
+                    Basic Building Construction modules
+                    with teaching resources.
+                </p>
+                <a href="pages/modules.html">
+    <button>View Modules</button>
+</a>
+            </div>
+
+
+            <div class="card">
+                <h3>Level 4 BDC</h3>
+                <p>
+                    Intermediate construction technology
+                    learning materials.
+                </p>
+                <a href="pages/modules.html">
+    <button>View Modules</button>
+</a>
+            </div>
+
+
+            <div class="card">
+                <h3>Level 5 BDC</h3>
+                <p>
+                    Advanced construction and supervision
+                    resources.
+                </p>
+                <a href="pages/modules.html">
+    <button>View Modules</button>
+</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Building Construction Pedagogy Documents
+        </p>
+
+    </footer>
+<script>
+
+function goToModules(){
+
+let search = document.getElementById("homeSearch").value;
+
+window.location.href = "pages/modules.html?search=" + search;
+
+}
+
+</script>
+
+<a 
+href="https://wa.me/250787160232" 
+class="whatsapp-button"
+target="_blank">
+
+💬
+
+</a>
+
+</body>
+</html>
